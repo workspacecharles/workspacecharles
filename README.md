@@ -1,47 +1,45 @@
 <p align="center">
-  <img src="./assets/banner.png" />
+  <img src="./assets/banner.jpeg" />
 </p>
 
 # Olá, eu sou Charles Gonzaga 👋
 
-Arquiteto de Software | Staff Engineer | Tech Lead <br>
-Sistemas Distribuídos • Cloud • IA • Backend
+Software Engineer | AI P&D <br>Expert in Multi-Agent Systems & LLMOps <br>Software Architect
 
 ## 🚀 Especialidades
 
-- Arquitetura de Software
-- Sistemas Distribuídos
 - Engenharia de Backend
-- Computação em Nuvem
+- Sistemas Distribuídos
 - Inteligência Artificial
+- Arquitetura de Software
 - Liderança Técnica
 
 ## 💻 Tecnologias
 
-- .NET / C#
-- Python
-- Node.js
+- C#, Python, Node.Js, PHP
+- Dotnet, Entity Framework Core, FastAPI, FastMCP
+- AI, LangChain, LangGraph, CrewAI, Agno, RedisVL (Redis Vector Library)
+- Data Base SQL (SQL Server, PostgreSQL, Oracle SQL, MySQL)
+- Data Base Redis, Data Base SQLite
 - RabbitMQ
-- PostgreSQL
 - Docker
-- Redis
+- GitHub Actions,  GCP (Google Cloud Platform), Azure Devops
+
+
 
 ## 🏗️ Arquitetura e Engenharia
 
 - Clean Architecture
 - DDD (Domain-Driven Design)
+- Screaming Architecture
+- Vertical Slice Architecture
 - CQRS
-- Arquitetura Orientada a Eventos
 - Microsserviços
 - Padrões de Projeto (GoF)
 
-## 📌 Projetos em Destaque
 
-- Laboratórios de Arquitetura
-- Exemplos com RabbitMQ
-- Catálogo de Padrões de Projeto
-
-## 🌎 Contato
+## 🌎 Quer me conhecer melhor?
 
 - Site: https://charlesgonzaga.github.io
 - LinkedIn: https://www.linkedin.com/in/charlesgonzaga
+- Medium: https://charlesgonzaga.medium.com/

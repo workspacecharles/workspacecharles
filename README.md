@@ -6,10 +6,6 @@
 
 📚 Este é o meu **perfil de laboratório e estudos**, onde guardo projetos de cursos e desafios técnicos.
 
-<br>
-
-## 💻 Metricas de desenvolvimento
-
 [![GitHub Streak](https://streak-stats.demolab.com?user=workspacecharles&theme=github-dark-blue&hide_border=true&locale=pt_BR&card_width=450)](https://git.io/streak-stats)
 
 <br>
